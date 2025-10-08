@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: basket-ios-component
+  namespace: experiments
+  title: Basket iOS Component
+  description: iOS mobile component for basket functionality
+spec:
+  type: ios-component
+  lifecycle: production
+  owner: group:experiments/team-bravo
+  system: system:experiments/basket
+  consumesApis:
+    - api:experiments/basket-v2-api
+    - api:experiments/basket-v3-api

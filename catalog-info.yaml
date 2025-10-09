@@ -2,7 +2,6 @@ apiVersion: backstage.io/v1alpha1
 kind: Location
 metadata:
   name: basket-mobile-components
-  namespace: experiments
   description: Mobile components for the basket system
 spec:
   targets:
